@@ -1,0 +1,1 @@
+Information retrieval refers to the concept of retrieving information matching a certain criteria. One can understand it in a concept of the search engine
