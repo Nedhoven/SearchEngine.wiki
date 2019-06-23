@@ -5,4 +5,4 @@ Here I explain exhibits individuals method in the project and their functionalit
 **Text Analyzing**
 
 * [PunctationTokenizer](https://github.com/Nedhoven/SearchEngine/wiki/PunctuationTokenizer)
-* [WordBreakToenizer](https://github.com/Nedhoven/SearchEngine/wiki/WordBreakTokenizer)
+* [WordBreakTokenizer](https://github.com/Nedhoven/SearchEngine/wiki/WordBreakTokenizer)
